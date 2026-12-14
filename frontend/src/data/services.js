@@ -1,0 +1,156 @@
+
+
+export const services = [
+  {
+    slug: "ui-ux-design",
+    icon: "FiPenTool",
+    title: "UI/UX Design",
+    tagline: "Design that earns trust in seconds.",
+    summary: "Research-driven interface design for web, mobile and enterprise products.",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTj6_oQdTyngFGyd-ani13mwQdnZRUHn8fUvLBohbXFB4F8LzJFLMzKvqA&s=10",
+    description:
+      "We craft interfaces that are intuitive first and beautiful second — grounded in user research and tested before a line of code is written.",
+    features: [
+      "User research & personas",
+      "Wireframing & prototyping",
+      "Design systems",
+      "Usability testing",
+      "Accessibility (WCAG) compliance",
+      "Developer handoff",
+    ],
+    benefits: [
+      "Lower support & training costs",
+      "Higher user satisfaction",
+      "Faster development handoff",
+      "Consistent brand experience",
+    ],
+    process: ["Research", "Wireframes", "Visual design", "Prototype testing", "Handoff & QA"],
+  },
+  {
+    slug: "web-application",
+    icon: "FiCode",
+    title: "Web Application",
+    tagline: "Complex problems, clean interfaces.",
+    summary: "Scalable SaaS platforms, dynamic websites and internal web applications built with modern frameworks.",
+    image: "https://www.delegateit.co.za/wp-content/uploads/2021/10/Web_App_Development.jpg",
+    description:
+      "From content-driven business websites to full SaaS products, we engineer web applications that are fast, SEO-ready, secure and built to scale with your user base.",
+    features: [
+      "React / Node architecture",
+      "REST & GraphQL APIs",
+      "Custom CMS / admin panel",
+      "SEO-first, responsive design",
+      "Role-based dashboards",
+      "Cloud-native deployment",
+    ],
+    benefits: [
+      "Faster time to market",
+      "Reliable, maintainable codebase",
+      "Higher search rankings",
+      "Built to scale",
+    ],
+    process: ["Technical discovery", "Architecture & design", "Sprint-based development", "QA & security testing", "Deployment & monitoring"],
+  },
+  {
+    slug: "mobile-app-development",
+    icon: "FiSmartphone",
+    title: "Mobile App Development",
+    tagline: "Native performance, on both stores.",
+    summary: "Native and cross-platform Android & iOS apps, built on a single maintainable codebase.",
+    image: "https://images.unsplash.com/photo-1607252650355-f7fd0460ccdb?q=80&w=1200&auto=format&fit=crop",
+    description:
+      "We build Android and iOS applications that feel fast and native — from Kotlin and SwiftUI builds to cross-platform apps — with clean architecture that's easy to extend and maintain.",
+    features: [
+      "Native Kotlin & SwiftUI development",
+      "Offline-first architecture",
+      "Push notifications",
+      "Apple Pay & in-app payments",
+      "Play Store & App Store deployment",
+      "Analytics & crash reporting",
+    ],
+    benefits: [
+      "Smooth, native feel on both platforms",
+      "Fewer crashes, better reviews",
+      "Faster feature rollouts",
+      "Store compliance handled for you",
+    ],
+    process: ["Product scoping", "UI/UX design", "Development sprints", "QA on real devices", "Store submission & support"],
+  },
+  {
+    slug: "e-commerce-development",
+    icon: "FiShoppingCart",
+    title: "E-Commerce Development",
+    tagline: "Storefronts built to convert.",
+    summary: "Custom online stores with fast checkout, inventory sync and payment gateway integration.",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaEIsUsHCD6_7E40n5vHr2Gc_rizPor6I-ZaqP1Wvy_jEdMaQT8xR3ECg&s=10",
+    description:
+      "We build e-commerce platforms — from headless storefronts to full custom builds — optimized for conversion and easy catalog management.",
+    features: [
+      "Custom storefront design",
+      "Payment gateway integration",
+      "Inventory & order management",
+      "Multi-currency support",
+      "Coupon & loyalty engines",
+      "Mobile-optimized checkout",
+    ],
+    benefits: [
+      "Higher conversion rates",
+      "Seamless order fulfillment",
+      "Scalable catalog management",
+      "Secure payment processing",
+    ],
+    process: ["Store planning", "UX & catalog design", "Development & integrations", "Payment & security testing", "Launch & optimization"],
+  },
+  {
+    slug: "erp-crm-development",
+    icon: "FiLayers",
+    title: "ERP/CRM Development",
+    tagline: "One system for sales and operations.",
+    summary: "Custom CRM and ERP platforms that unify sales, support, finance, inventory and HR into one command center.",
+image: "https://5.imimg.com/data5/CU/DK/BI/SELLER-4108331/erp-software-development.jpg1",
+    description:
+      "We design and build CRM and ERP systems tailored to how your teams actually work — from lead capture and pipeline management to finance, inventory and payroll — replacing scattered spreadsheets with a single source of truth.",
+    features: [
+      "Lead & pipeline management",
+      "Finance, accounting & payroll",
+      "Inventory & procurement",
+      "Custom dashboards & reporting",
+      "Role-based access control",
+      "Third-party API integrations",
+    ],
+    benefits: [
+      "Faster lead response times",
+      "Real-time business visibility",
+      "Fewer dropped leads, lower operational costs",
+      "Scales as you grow",
+    ],
+    process: ["Discovery & workflow mapping", "Module architecture", "Agile development", "UAT & deployment", "Training & ongoing support"],
+  },
+  {
+    slug: "maintenance-support",
+    icon: "FiTool",
+    title: "Maintenance & Support",
+    tagline: "Keep it running. Keep it secure.",
+    summary: "Ongoing monitoring, updates and support plans for web and mobile products.",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvBmjN_KLB5cuc0LNF6uAgv_TDk-Et9SPD85iDJHZDMA&s=10",
+    description:
+      "Our support plans cover monitoring, bug fixes, security patches and feature updates so your product stays reliable long after launch.",
+    features: [
+      "24/7 uptime monitoring",
+      "Security patching",
+      "Performance tuning",
+      "Bug fixes & SLAs",
+      "Feature enhancements",
+      "Monthly health reports",
+    ],
+    benefits: [
+      "Minimal downtime",
+      "Lower long-term risk",
+      "Predictable support costs",
+      "Peace of mind",
+    ],
+    process: ["Support audit", "SLA definition", "Monitoring setup", "Ongoing maintenance", "Quarterly review"],
+  },
+];
+
+export const getServiceBySlug = (slug) => services.find((s) => s.slug === slug);

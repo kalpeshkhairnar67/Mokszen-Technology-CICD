@@ -1,0 +1,1 @@
+# MoksZen Spring Boot backend\n\nJava 17 / Spring Boot 3.3.4 API. Runtime configuration is supplied through environment variables in Docker Compose. See `../README-CICD.md`.\n
