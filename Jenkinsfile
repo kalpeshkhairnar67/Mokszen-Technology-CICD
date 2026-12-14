@@ -58,7 +58,7 @@ pipeline {
                 sh '''
                     set -eu
                     for attempt in $(seq 1 30); do
-                      if curl --fail --silent http://127.0.0.1:8081/ >/dev/null; then
+                      if curl --fail --silent http://127.0.0.1:80/ >/dev/null; then
                         echo "Frontend is responding."
                         exit 0
                       fi
